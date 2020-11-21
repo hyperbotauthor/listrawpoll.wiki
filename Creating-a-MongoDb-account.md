@@ -70,3 +70,14 @@ Select Allow access from anywhere then press Confirm
 
 ![](https://i.imgur.com/NEAYcuj.png)
 
+From the Get Started guide select Connect to your cluster, then press Connect
+
+![](https://i.imgur.com/Xgx9nRq.png)
+
+Select Connect your application
+
+![](https://i.imgur.com/Uflg9Y2.png)
+
+Copy your connection string and replace the password with your database user's password, and dbname with your database name
+
+![](https://i.imgur.com/6sPNvSA.png)
