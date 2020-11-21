@@ -82,7 +82,7 @@ Select Connect your application
 
 ![](https://i.imgur.com/Uflg9Y2.png)
 
-Copy your connection string and replace the <password> with your database user's password, delete everything from <dbname> onward, you won't need this.
+Copy your connection string and replace the password with your database user's password, delete everything from dbname onward, you won't need this.
 
 ![](https://i.imgur.com/6sPNvSA.png)
 
