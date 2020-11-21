@@ -34,7 +34,7 @@ Set config var `SITE_HOST` to the host of your app ( you can obtain this by chan
 
 Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
 
-When everything was said and done, your Heroku config vars section should look like this
+When everything was said and done, your Heroku config vars section should look like this ( of course `BANNED_POLLS` and `BANNED_USERS` can be empty )
 
 ![](https://i.imgur.com/hgTTvRC.png)
 
