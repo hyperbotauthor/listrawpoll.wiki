@@ -34,3 +34,19 @@ Edit your account details ( it is safe to accept defaults ), then press Create C
 
 ![](https://i.imgur.com/j7vWBUi.png)
 
+From the Get Started guide select Create your first database user
+
+![](https://i.imgur.com/FmjY0L4.png)
+
+Click on Database Access
+
+![](https://i.imgur.com/v0K5h71.png)
+
+Click on Add New Database User
+
+![](https://i.imgur.com/tSvDTwq.png)
+
+For Authentication Method select password, enter a username and a password
+
+![](https://i.imgur.com/RgGe2dY.png)
+
