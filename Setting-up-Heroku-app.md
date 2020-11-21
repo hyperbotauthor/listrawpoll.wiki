@@ -14,6 +14,18 @@ Visit https://lichess.org/account/oauth/app and click Register new OAuth app.
 
 Fill in details as shown in the image and change `listrawpoll` to your app name everywhere.
 
+Homepage URL should be ( change `listrawpoll` to your app name )
+
+```
+https://listrawpoll.herokuapp.com/auth/lichess
+```
+
+Callback URL should be ( change `listrawpoll` to your app name )
+
+```
+https://listrawpoll.herokuapp.com/auth/lichess/callback
+```
+
 ## Configure Heroku app
 
 In the app's dashboard go to Settings and set config vars `LICHESS_CLIENT_ID` and `LICHESS_CLIENT_SECRET` to the ones of your lichess OAuth app.
