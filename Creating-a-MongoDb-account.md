@@ -78,6 +78,8 @@ Select Connect your application
 
 ![](https://i.imgur.com/Uflg9Y2.png)
 
-Copy your connection string and replace the password with your database user's password, and dbname with your database name
+Copy your connection string and replace the <password> with your database user's password, and <dbname> with your database user name
 
 ![](https://i.imgur.com/6sPNvSA.png)
+
+![](https://i.imgur.com/1GHKqJY.png)
