@@ -1,0 +1,21 @@
+# Setting up Heroku account
+
+## Create Heroku app
+
+Sign up to Heroku if you have not already.
+
+Create a new app.
+
+## Create Oauth app at lichess
+
+Visit https://lichess.org/account/oauth/app and click Register new OAuth app.
+
+![](https://i.imgur.com/9EfwNkg.png)
+
+Fill in details as shown in the image and change `listrawpoll` to your app name everywhere.
+
+## Configure Heroku app
+
+In the app's dashboard go to Settings and set config vars `LICHESS_CLIENT_ID` and `LICHESS_CLIENT_SECRET` to the ones of your lichess OAuth app.
+
+Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account .
