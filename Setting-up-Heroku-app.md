@@ -48,6 +48,8 @@ Your app is up and running now, you can open it with the Open app button.
 
 Config var `BANNED_POLLS` should be a space separated list of poll ids you want to ban. Poll id can be found in poll details on the page.
 
+![](https://i.imgur.com/v1s6HBB.png)
+
 ### Ban user
 
 Config var `BANNED_USERS` should be a space separated list of lichess usernames you want to ban.
