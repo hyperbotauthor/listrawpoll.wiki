@@ -48,7 +48,7 @@ Click on Add New Database User
 
 ![](https://i.imgur.com/tSvDTwq.png)
 
-For Authentication Method select password, enter a username and a password ( in the image I typed in a password containing special characters to make it safe, but this need url encoding, so for your purposes it is better to press Auto generate password and copy this )
+For Authentication Method select password, enter a username and a password ( in the image a password containing special characters was typed in manually, but this needs url encoding due to special characters, so it is safest to press **Autogenerate Secure Password** and reveal / copy this )
 
 ![](https://i.imgur.com/RgGe2dY.png)
 
