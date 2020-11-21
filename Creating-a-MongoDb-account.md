@@ -78,7 +78,21 @@ Select Connect your application
 
 ![](https://i.imgur.com/Uflg9Y2.png)
 
-Copy your connection string and replace the <password> with your database user's password, and <dbname> with your database user name
+Copy your connection string and replace the <password> with your database user's password, delete everything from <dbname> onward, you won't need this
+
+So if you copied
+
+```
+mongodb+srv://hyperchessbot:<password>@cluster0.bv7tb.mongodb.net/<dbname>?retryWrites=true&w=majority
+```
+
+edit it to
+
+```
+mongodb+srv://hyperchessbot:youractualpassword@cluster0.bv7tb.mongodb.net
+```
+
+and save this as a Heroku config var under the key `MONGODB_URI` .
 
 ![](https://i.imgur.com/6sPNvSA.png)
 
