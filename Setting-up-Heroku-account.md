@@ -18,4 +18,4 @@ Fill in details as shown in the image and change `listrawpoll` to your app name 
 
 In the app's dashboard go to Settings and set config vars `LICHESS_CLIENT_ID` and `LICHESS_CLIENT_SECRET` to the ones of your lichess OAuth app.
 
-Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account .
+Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
