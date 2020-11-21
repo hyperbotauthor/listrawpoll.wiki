@@ -21,3 +21,11 @@ In the app's dashboard go to Settings and set config vars `LICHESS_CLIENT_ID` an
 Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
 
 Set config var `SITE_HOST` to the host of your app ( you can obtain this by changing `listrawpoll` in `listrawpoll.herokuapp.com` to your app name ).
+
+## Link GitHub account
+
+In the Deploy tab link your forked repository to your app.
+
+Enable Automatic Deploys and press Deploy Branch for the first deploy.
+
+Your app is up and running now.
