@@ -50,3 +50,23 @@ For Authentication Method select password, enter a username and a password
 
 ![](https://i.imgur.com/RgGe2dY.png)
 
+From Database User Privileges select Atlas admin, then press Add User
+
+![](https://i.imgur.com/0n1zVVi.png)
+
+You can add further users to your database by pressing ADD NEW DATABASE USER, but we will be content with one user
+
+![](https://i.imgur.com/pjcDowD.png)
+
+Click on Network Access
+
+![](https://i.imgur.com/UPaLOOK.png)
+
+Click on Add IP Address
+
+![](https://i.imgur.com/8KbHrXM.png)
+
+Select Allow access from anywhere then press Confirm
+
+![](https://i.imgur.com/NEAYcuj.png)
+
