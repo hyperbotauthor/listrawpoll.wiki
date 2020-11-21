@@ -40,4 +40,4 @@ In the Deploy tab link your forked repository to your app.
 
 Enable Automatic Deploys and press Deploy Branch for the first deploy.
 
-Your app is up and running now.
+Your app is up and running now, you can open it with the Open app button.
