@@ -99,3 +99,5 @@ mongodb+srv://hyperchessbot:youractualpassword@cluster0.bv7tb.mongodb.net
 ```
 
 and save this as a Heroku config var under the key `MONGODB_URI` .
+
+Of course instead of hyperchessbot you need your actual database user name ( but this will be filled in for you, when you copy ).
