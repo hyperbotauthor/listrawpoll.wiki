@@ -30,9 +30,9 @@ https://listrawpoll.herokuapp.com/auth/lichess/callback
 
 In the app's dashboard go to Settings and set config vars `LICHESS_CLIENT_ID` and `LICHESS_CLIENT_SECRET` to the ones of your lichess OAuth app.
 
-Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
-
 Set config var `SITE_HOST` to the host of your app ( you can obtain this by changing `listrawpoll` in `listrawpoll.herokuapp.com` to your app name ).
+
+Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
 
 ## Link GitHub account
 
