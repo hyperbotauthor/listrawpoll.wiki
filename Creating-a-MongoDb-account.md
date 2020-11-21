@@ -72,7 +72,7 @@ Select Allow access from anywhere then press Confirm
 
 From the Get Started guide select Connect to your cluster, then press Connect
 
-![](https://i.imgur.com/Xgx9nRq.png)
+![](https://i.imgur.com/a4kIDHq.png)
 
 Select Connect your application
 
