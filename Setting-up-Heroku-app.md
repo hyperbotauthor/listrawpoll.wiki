@@ -41,3 +41,13 @@ In the Deploy tab link your forked repository to your app.
 Enable Automatic Deploys and press Deploy Branch for the first deploy.
 
 Your app is up and running now, you can open it with the Open app button.
+
+## Moderation
+
+### Ban poll
+
+Config var `BANNED_POLLS` should be a space separated list of poll ids you want to ban. Poll id can be found in poll details on the page.
+
+### Ban user
+
+Config var `BANNED_USERS` should be a space separated list of lichess usernames you want to ban.
