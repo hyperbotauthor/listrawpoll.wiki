@@ -34,7 +34,7 @@ Set config var `SITE_HOST` to the host of your app ( you can obtain this by chan
 
 Set config var `MONGODB_URI` as stated in https://github.com/hyperbotauthor/listrawpoll/wiki/Creating-a-MongoDb-account#creating-a-mongodb-account .
 
-When everything was seid and done, your Heroku config var section should look like this
+When everything was said and done, your Heroku config var section should look like this
 
 ![](https://i.imgur.com/hgTTvRC.png)
 
