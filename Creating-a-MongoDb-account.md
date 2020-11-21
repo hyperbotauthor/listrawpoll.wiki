@@ -34,6 +34,8 @@ Edit your account details ( it is safe to accept defaults ), then press Create C
 
 ![](https://i.imgur.com/j7vWBUi.png)
 
+## Setting up database
+
 From the Get Started guide select Create your first database user
 
 ![](https://i.imgur.com/FmjY0L4.png)
@@ -73,6 +75,8 @@ Select Allow access from anywhere then press Confirm
 From the Get Started guide select Connect to your cluster, then press Connect
 
 ![](https://i.imgur.com/a4kIDHq.png)
+
+## Obtaining MONGODB_URI
 
 Select Connect your application
 
