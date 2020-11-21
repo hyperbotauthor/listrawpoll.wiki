@@ -50,7 +50,7 @@ Click on Add New Database User
 
 For Authentication Method select "Password", and enter a username ( consisting of only small cap letters, don't use any special characters, **`YoBot_v2`** not good, **`yobotversiontwo`** good ) and password ( in the image a password containing special characters was typed in manually, which is not a good idea, because this needs url encoding due to special characters, so it is safest to press **Autogenerate Secure Password** and SHOW / Copy this auto generated password )
 
-![](https://i.imgur.com/RgGe2dY.png)
+![](https://i.imgur.com/F5WigqF.png)
 
 From Database User Privileges select Atlas admin, then press Add User
 
