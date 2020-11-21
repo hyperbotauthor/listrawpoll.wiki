@@ -38,6 +38,8 @@ When everything was said and done, your Heroku config vars section should look l
 
 ![](https://i.imgur.com/hgTTvRC.png)
 
+Dont't forget to change `listrawpoll` underlined with green line to your actual app name.
+
 ## Link GitHub account
 
 In the Deploy tab link your forked repository to your app.
